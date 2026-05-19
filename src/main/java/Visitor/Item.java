@@ -1,4 +1,5 @@
 package Visitor;
 
-public class Item {
+public interface Item {
+    String aceitar(Visitor visitor);
 }
